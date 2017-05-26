@@ -9,6 +9,7 @@ Welcome to the atom-link-memo wiki!
 - 参考にできそう
   - [GitHub - t9md/atom-quick-highlight: Highlight text quickly](https://github.com/t9md/atom-quick-highlight)
   - [awiki](https://atom.io/packages/awiki)
+  - [raccy/show-ideographic-space: Atom package show ideographic space.](https://github.com/raccy/show-ideographic-space)
 
 # ToDo
 
